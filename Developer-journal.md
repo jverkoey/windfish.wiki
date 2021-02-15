@@ -2,17 +2,17 @@ This journal will capture thoughts, inspiration, and music that went into the cr
 
 # Feb 14, 2021
 
-## Today's background music
+## 🎧🎵 Today's headphone tracks 🎧🎵
 
 - https://soundcloud.com/goldcap/the-goldcast-059-feb-12-2021-with-guestmix-by-depart
 
-## What was worked on today
+## ✅ What was worked on today
 
 - Replacing the inspector pane's nested tab hierarchy with an NSOutlineView. Goal being two-fold:
   1. Simplify the inspector interface by removing the hierarchical tab navigation pattern.
   2. Afford space for richer editing of the project configuration.
 
-## Mockups
+## 📝 Mockups
 
 An improved region editor, with more space for previewing information related to the region:
 
