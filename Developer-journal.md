@@ -45,3 +45,5 @@ Suggestions from [kemenaran](https://github.com/kemenaran) via the [LADX Discord
 > Is there yet a way to see where a piece of data in ROM is likely to end up – or where a piece of data in RAM comes from?
 >
 > Can Windfish infer that some ROM data is tile data (because it ends up being copied in VRAM) yet? Or is it a technically difficult thing to infer?
+
+Solid first substantial feedback for Windfish. The navigation issue in particular is one that's been frustrating me for a while, so I'll likely work on that after I've gotten the configuration outline migration finished.
