@@ -16,13 +16,13 @@ This journal will capture thoughts, inspiration, and music that went into the cr
 
 An improved region editor, with more space for previewing information related to the region:
 
-![Region editor](gfx/2021-02-14-region-editor.png)
+<img src="gfx/2021-02-14-region-editor.png" width="300" title="Region editor">
 
 Am considering adding the ability to comment on regions which will in turn generate comments in the generated source.
 
 The new inspector pane will likely feature two separate sections: Configuration and Insights.
 
-![Initial outline](gfx/2021-02-14-initial-outline.png)
+<img src="gfx/2021-02-14-initial-outline.png" width="300" title="Initial outline">
 
 Configuration will list all human-provided information for the project.
 
