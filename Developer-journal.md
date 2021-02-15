@@ -24,9 +24,15 @@ The new inspector pane will likely feature two separate sections: Configuration 
 
 <img src="gfx/2021-02-14-initial-outline.png" width="300" title="Initial outline">
 
-Configuration will list all human-provided information for the project.
+- Configuration will list all human-provided information for the project.
+- Insights will list everything that Windfish was able to infer automatically as part of disassembly.
 
-Insights will list everything that Windfish was able to infer automatically as part of disassembly.
+Regions are now appearing in the outline list:
+
+<img src="gfx/2021-02-14-regions.png" width="300" title="Starting to show regions">
+
+I'll need to think of how regions should be organized so that the list isn't obnoxiously long, but also to ensure that it's not a pain to find and edit a region.
+At this point I'm thinking of simply grouping regions by bank.
 
 ## Community discussions
 
