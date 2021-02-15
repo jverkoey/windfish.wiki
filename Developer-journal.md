@@ -2,15 +2,25 @@ This journal will capture thoughts, inspiration, and music that went into the cr
 
 # Feb 14, 2021
 
-Today's background music:
+## Today's background music
 
 - https://soundcloud.com/goldcap/the-goldcast-059-feb-12-2021-with-guestmix-by-depart
 
-What was worked on today:
+## What was worked on today
 
 - Replacing the IDE's nested tab hierarchy with an NSOutlineView. Goal being two-fold:
   1. Simplify the inspector interface by removing the hierarchical tab navigation pattern.
   2. Afford space for richer editing of the project configuration.
+
+## Mockups
+
+An improved region editor, with more space for previewing information related to the region:
+
+![Region editor](gfx/2021-02-14-region-editor.png)
+
+Am considering adding the ability to comment on regions which will in turn generate comments in the generated source.
+
+## Community discussions
 
 Suggestions from [kemenaran](https://github.com/kemenaran) via the [LADX Discord](https://discord.gg/Kys3F32c):
 
