@@ -8,7 +8,7 @@ This journal will capture thoughts, inspiration, and music that went into the cr
 
 ## What was worked on today
 
-- Replacing the IDE's nested tab hierarchy with an NSOutlineView. Goal being two-fold:
+- Replacing the inspector pane's nested tab hierarchy with an NSOutlineView. Goal being two-fold:
   1. Simplify the inspector interface by removing the hierarchical tab navigation pattern.
   2. Afford space for richer editing of the project configuration.
 
@@ -19,6 +19,14 @@ An improved region editor, with more space for previewing information related to
 ![Region editor](gfx/2021-02-14-region-editor.png)
 
 Am considering adding the ability to comment on regions which will in turn generate comments in the generated source.
+
+The new inspector pane will likely feature two separate sections: Configuration and Insights.
+
+![Initial outline](gfx/2021-02-14-initial-outline.png)
+
+Configuration will list all human-provided information for the project.
+
+Insights will list everything that Windfish was able to infer automatically as part of disassembly.
 
 ## Community discussions
 
